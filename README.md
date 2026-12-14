@@ -29,9 +29,9 @@
 
 <table>
   <tr>
-    <td align="center"><img src="docs/screenshots/popup-uk.png" width="270" alt="ToneForge popup — Ukrainian UI"></td>
-    <td align="center"><img src="docs/screenshots/pedalboard.png" width="270" alt="ToneForge pedalboard"></td>
-    <td align="center"><img src="docs/screenshots/popup-en.png" width="270" alt="ToneForge popup — English UI"></td>
+    <td align="center"><img src="Docs/screenshots/popup-uk.png" width="270" alt="ToneForge popup — Ukrainian UI"></td>
+    <td align="center"><img src="Docs/screenshots/pedalboard.png" width="270" alt="ToneForge pedalboard"></td>
+    <td align="center"><img src="Docs/screenshots/popup-en.png" width="270" alt="ToneForge popup — English UI"></td>
   </tr>
   <tr>
     <td align="center"><sub>🇺🇦 Спектр «до / після»</sub></td>
