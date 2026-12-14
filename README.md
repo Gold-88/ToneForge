@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/banner.svg" alt="ToneForge — музична кузня / music forge" width="100%">
+<img src="Docs/banner.svg" alt="ToneForge — музична кузня / music forge" width="100%">
 
 <br>
 
