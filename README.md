@@ -90,7 +90,7 @@
 
 ### Як обробляється звук
 
-<img src="docs/chain.svg" alt="Ланцюжок обробки ToneForge" width="100%">
+<img src="Docs/chain.svg" alt="Ланцюжок обробки ToneForge" width="100%">
 
 Інфраниз прибирається, атака ударних повертається, тембр правиться трьома смугами й нахилом спектра, бруд у зоні 120–600 Гц знімається динамічно, верхні гармоніки синтезуються для прозорості, лампове насичення додає тіла, сцена вирівнюється й бас іде в моно, клей збирає мікс докупи, а true-peak лімітер тримає стелю.
 
@@ -213,7 +213,7 @@ The processing engine is written in Rust and compiled to WASM. Everything runs *
 
 ### How the sound is processed
 
-<img src="docs/chain.svg" alt="ToneForge signal chain" width="100%">
+<img src="Docs/chain.svg" alt="ToneForge signal chain" width="100%">
 
 Subsonic rumble is removed, drum attack is restored, tone is shaped by three bands and a spectral tilt, mud in the 120–600 Hz zone is cleared dynamically, upper harmonics are synthesized for clarity, tube-style saturation adds body, the stage is aligned and bass goes mono, glue holds the mix together, and the true-peak limiter keeps the ceiling.
 
