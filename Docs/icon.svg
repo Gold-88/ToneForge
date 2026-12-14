@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="ToneForge">
+  <defs>
+    <linearGradient id="tf" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#19e3ff"/>
+      <stop offset="0.55" stop-color="#a06bff"/>
+      <stop offset="1" stop-color="#ff4fa3"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="33.28" fill="#070a14"/>
+  <rect x="4.48" y="4.48" width="119.04" height="119.04" rx="28.16" fill="none" stroke="url(#tf)" stroke-width="8.96"/>
+  <g fill="url(#tf)">
+    <rect x="25.28" y="49.664" width="10.88" height="28.672" rx="5.44"/>
+    <rect x="43.20" y="37.376" width="10.88" height="53.248" rx="5.44"/>
+    <rect x="61.12" y="24.064" width="10.88" height="79.872" rx="5.44"/>
+    <rect x="79.04" y="40.448" width="10.88" height="47.104" rx="5.44"/>
+    <rect x="95.68" y="51.712" width="10.88" height="24.576" rx="5.44"/>
+  </g>
+</svg>

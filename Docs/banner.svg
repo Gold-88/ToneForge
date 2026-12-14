@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="ToneForge — музична кузня / music forge">
+  <defs>
+    <linearGradient id="mark" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#19e3ff"/>
+      <stop offset="0.55" stop-color="#a06bff"/>
+      <stop offset="1" stop-color="#ff4fa3"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0e1c"/>
+      <stop offset="1" stop-color="#121829"/>
+    </linearGradient>
+    <linearGradient id="spec" x1="880" y1="0" x2="1230" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#19e3ff"/>
+      <stop offset="0.3" stop-color="#4fa8ff"/>
+      <stop offset="0.55" stop-color="#a06bff"/>
+      <stop offset="0.8" stop-color="#ff4fa3"/>
+      <stop offset="1" stop-color="#ffc857"/>
+    </linearGradient>
+    <radialGradient id="glowV" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a06bff" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#a06bff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#19e3ff" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#19e3ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="340" rx="18" fill="url(#bg)"/>
+  <ellipse cx="1130" cy="10" rx="430" ry="270" fill="url(#glowV)"/>
+  <ellipse cx="40" cy="335" rx="400" ry="230" fill="url(#glowC)"/>
+  <rect x="1" y="1" width="1278" height="338" rx="17" fill="none" stroke="#26304d" stroke-width="2"/>
+
+  <g transform="translate(56,106)">
+    <rect width="128" height="128" rx="33.28" fill="#070a14"/>
+    <rect x="4.48" y="4.48" width="119.04" height="119.04" rx="28.16" fill="none" stroke="url(#mark)" stroke-width="8.96"/>
+    <g fill="url(#mark)">
+      <rect x="25.28" y="49.664" width="10.88" height="28.672" rx="5.44"/>
+      <rect x="43.20" y="37.376" width="10.88" height="53.248" rx="5.44"/>
+      <rect x="61.12" y="24.064" width="10.88" height="79.872" rx="5.44"/>
+      <rect x="79.04" y="40.448" width="10.88" height="47.104" rx="5.44"/>
+      <rect x="95.68" y="51.712" width="10.88" height="24.576" rx="5.44"/>
+    </g>
+  </g>
+
+  <text x="224" y="152" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="60" font-weight="800" letter-spacing="9" fill="url(#mark)">TONEFORGE</text>
+  <text x="226" y="188" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="16" letter-spacing="5" fill="#8892b0">МУЗИЧНА КУЗНЯ · MUSIC FORGE</text>
+  <text x="226" y="224" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="18" fill="#eef2ff">Чисто · прозоро · щільно · Clean, transparent, solid</text>
+
+  <g font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1" text-anchor="middle">
+    <rect x="224" y="252" width="88" height="30" rx="8" fill="#141c30" stroke="#4fa8ff" stroke-width="1.4"/>
+    <text x="268" y="272" fill="#4fa8ff">SUB</text>
+    <rect x="324" y="252" width="88" height="30" rx="8" fill="#141c30" stroke="#19e3ff" stroke-width="1.4"/>
+    <text x="368" y="272" fill="#19e3ff">TONE</text>
+    <rect x="424" y="252" width="88" height="30" rx="8" fill="#141c30" stroke="#b6ff3d" stroke-width="1.4"/>
+    <text x="468" y="272" fill="#b6ff3d">AIR</text>
+    <rect x="524" y="252" width="88" height="30" rx="8" fill="#141c30" stroke="#ff4fa3" stroke-width="1.4"/>
+    <text x="568" y="272" fill="#ff4fa3">WARM</text>
+    <rect x="624" y="252" width="88" height="30" rx="8" fill="#141c30" stroke="#a06bff" stroke-width="1.4"/>
+    <text x="668" y="272" fill="#a06bff">GLUE</text>
+    <rect x="724" y="252" width="88" height="30" rx="8" fill="#141c30" stroke="#ff5470" stroke-width="1.4"/>
+    <text x="768" y="272" fill="#ff5470">LIMIT</text>
+  </g>
+
+  <line x1="846" y1="66" x2="846" y2="300" stroke="#26304d" stroke-width="2"/>
+
+  <path d="M886 250V156.5 M898.5 250V127.6 M911 250V105.5 M923.5 250V93.6 M936 250V100.4 M948.5 250V114 M961 250V124.2 M973.5 250V131 M986 250V137.8 M998.5 250V144.6 M1011 250V151.4 M1023.5 250V156.5 M1036 250V161.6 M1048.5 250V165 M1061 250V168.4 M1073.5 250V171.8 M1086 250V175.2 M1098.5 250V178.6 M1111 250V182 M1123.5 250V178.6 M1136 250V171.8 M1148.5 250V165 M1161 250V168.4 M1173.5 250V178.6 M1186 250V192.2 M1198.5 250V205.8 M1211 250V219.4 M1223.5 250V229.6"
+        stroke="url(#spec)" stroke-width="8" stroke-linecap="round" fill="none"/>
+
+  <polyline points="886,156.5 898.5,127.6 911,105.5 923.5,93.6 936,100.4 948.5,114 961,124.2 973.5,131 986,137.8 998.5,144.6 1011,151.4 1023.5,156.5 1036,161.6 1048.5,165 1061,175 1073.5,182 1086,190 1098.5,196 1111,202 1123.5,206 1136,210 1148.5,214 1161,218 1173.5,222 1186,228 1198.5,234 1211,240 1223.5,244"
+            fill="none" stroke="#eef2ff" stroke-opacity="0.42" stroke-width="1.6"/>
+
+  <line x1="880" y1="250.5" x2="1230" y2="250.5" stroke="#26304d" stroke-width="1.5"/>
+
+  <g font-family="ui-monospace, Consolas, monospace" font-size="10" fill="#8892b0">
+    <line x1="886" y1="270" x2="906" y2="270" stroke="#eef2ff" stroke-opacity="0.42" stroke-width="1.6"/>
+    <text x="912" y="273">до / before</text>
+    <line x1="1010" y1="270" x2="1030" y2="270" stroke="url(#spec)" stroke-width="4"/>
+    <text x="1036" y="273">після / after</text>
+    <text x="886" y="292">30 Hz</text>
+    <text x="1223.5" y="292" text-anchor="end">20 kHz</text>
+  </g>
+</svg>

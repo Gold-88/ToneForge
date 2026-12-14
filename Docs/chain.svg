@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="ToneForge pedalboard signal chain">
+  <rect width="1200" height="210" rx="16" fill="#070a14"/>
+  <rect x="1" y="1" width="1198" height="208" rx="15" fill="none" stroke="#26304d" stroke-width="2"/>
+
+  <text x="17" y="34" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="13" letter-spacing="2.5" fill="#8892b0">ПЕДАЛБОРД · SIGNAL CHAIN</text>
+
+  <g font-family="system-ui, Segoe UI, Roboto, sans-serif" text-anchor="middle">
+    <rect x="17" y="58" width="104" height="90" rx="12" fill="#141c30" stroke="#4fa8ff" stroke-width="1.6"/>
+    <text x="69" y="94" font-size="14" font-weight="700" fill="#4fa8ff">SUB</text>
+    <text x="69" y="114" font-size="9.5" fill="#8892b0">HPF</text>
+    <text x="69" y="172" font-size="9.5" font-family="ui-monospace, Consolas, monospace" fill="#8892b0">інфра / sub</text>
+
+    <rect x="135" y="58" width="104" height="90" rx="12" fill="#141c30" stroke="#ffc857" stroke-width="1.6"/>
+    <text x="187" y="94" font-size="14" font-weight="700" fill="#ffc857">PUNCH</text>
+    <text x="187" y="114" font-size="9.5" fill="#8892b0">attack</text>
+    <text x="187" y="172" font-size="9.5" font-family="ui-monospace, Consolas, monospace" fill="#8892b0">атака / punch</text>
+
+    <rect x="253" y="58" width="104" height="90" rx="12" fill="#141c30" stroke="#19e3ff" stroke-width="1.6"/>
+    <text x="305" y="94" font-size="14" font-weight="700" fill="#19e3ff">TONE</text>
+    <text x="305" y="114" font-size="9.5" fill="#8892b0">3 bands</text>
+    <text x="305" y="172" font-size="9.5" font-family="ui-monospace, Consolas, monospace" fill="#8892b0">тембр / tone</text>
+
+    <rect x="371" y="58" width="104" height="90" rx="12" fill="#141c30" stroke="#3ddc97" stroke-width="1.6"/>
+    <text x="423" y="94" font-size="14" font-weight="700" fill="#3ddc97">TILT</text>
+    <text x="423" y="114" font-size="9.5" fill="#8892b0">bass / top</text>
+    <text x="423" y="172" font-size="9.5" font-family="ui-monospace, Consolas, monospace" fill="#8892b0">нахил / tilt</text>
+
+    <rect x="489" y="58" width="104" height="90" rx="12" fill="#141c30" stroke="#d9a06b" stroke-width="1.6"/>
+    <text x="541" y="94" font-size="14" font-weight="700" fill="#d9a06b">MUD</text>
+    <text x="541" y="114" font-size="9.5" fill="#8892b0">dynamic</text>
+    <text x="541" y="172" font-size="9.5" font-family="ui-monospace, Consolas, monospace" fill="#8892b0">бруд / mud</text>
+
+    <rect x="607" y="58" width="104" height="90" rx="12" fill="#141c30" stroke="#b6ff3d" stroke-width="1.6"/>
+    <text x="659" y="94" font-size="14" font-weight="700" fill="#b6ff3d">AIR</text>
+    <text x="659" y="114" font-size="9.5" fill="#8892b0">harmonics</text>
+    <text x="659" y="172" font-size="9.5" font-family="ui-monospace, Consolas, monospace" fill="#8892b0">повітря / air</text>
+
+    <rect x="725" y="58" width="104" height="90" rx="12" fill="#141c30" stroke="#ff4fa3" stroke-width="1.6"/>
+    <text x="777" y="94" font-size="14" font-weight="700" fill="#ff4fa3">WARM</text>
+    <text x="777" y="114" font-size="9.5" fill="#8892b0">tube</text>
+    <text x="777" y="172" font-size="9.5" font-family="ui-monospace, Consolas, monospace" fill="#8892b0">тепло / warm</text>
+
+    <rect x="843" y="58" width="104" height="90" rx="12" fill="#141c30" stroke="#a06bff" stroke-width="1.6"/>
+    <text x="895" y="94" font-size="14" font-weight="700" fill="#a06bff">FIELD</text>
+    <text x="895" y="114" font-size="9.5" fill="#8892b0">width</text>
+    <text x="895" y="172" font-size="9.5" font-family="ui-monospace, Consolas, monospace" fill="#8892b0">сцена / stage</text>
+
+    <rect x="961" y="58" width="104" height="90" rx="12" fill="#141c30" stroke="#19e3ff" stroke-width="1.6"/>
+    <text x="1013" y="94" font-size="14" font-weight="700" fill="#19e3ff">GLUE</text>
+    <text x="1013" y="114" font-size="9.5" fill="#8892b0">compressor</text>
+    <text x="1013" y="172" font-size="9.5" font-family="ui-monospace, Consolas, monospace" fill="#8892b0">клей / glue</text>
+
+    <rect x="1079" y="58" width="104" height="90" rx="12" fill="#141c30" stroke="#ff5470" stroke-width="1.6"/>
+    <text x="1131" y="94" font-size="14" font-weight="700" fill="#ff5470">LIMIT</text>
+    <text x="1131" y="114" font-size="9.5" fill="#8892b0">true-peak</text>
+    <text x="1131" y="172" font-size="9.5" font-family="ui-monospace, Consolas, monospace" fill="#8892b0">стеля / ceiling</text>
+  </g>
+
+  <g stroke="#8892b0" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M123 97 L133 103 L123 109"/>
+    <path d="M241 97 L251 103 L241 109"/>
+    <path d="M359 97 L369 103 L359 109"/>
+    <path d="M477 97 L487 103 L477 109"/>
+    <path d="M595 97 L605 103 L595 109"/>
+    <path d="M713 97 L723 103 L713 109"/>
+    <path d="M831 97 L841 103 L831 109"/>
+    <path d="M949 97 L959 103 L949 109"/>
+    <path d="M1067 97 L1077 103 L1067 109"/>
+  </g>
+
+  <text x="1183" y="196" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="10" fill="#8892b0">кожен модуль вимикається окремо · every module switches independently</text>
+</svg>
