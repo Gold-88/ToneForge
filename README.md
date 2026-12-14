@@ -290,7 +290,7 @@ Permissions: `tabCapture` (get the tab's audio after you press the button), `off
 
 ## ☕ Підтримати проєкт / Support the project
 
-<img src="docs/icon.svg" width="72" alt="ToneForge">
+<img src="Docs/icon.svg" width="72" alt="ToneForge">
 
 **ToneForge нічого не коштує і нічого не продає.**
 **ToneForge costs nothing and sells nothing.**
