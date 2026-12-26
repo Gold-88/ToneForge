@@ -60,7 +60,7 @@ ToneForge — розширення для Brave та Chrome, яке робить
 - 🔬 48 або 96 кГц і оверсемплінг 2× для нелінійних модулів
 - 🛡 True-peak лімітер із 4× вимірюванням піків — без кліпінгу й хрипу
 - 💾 Експорт пресета в JSON
-- 🌐 Українська та англійська — перемикання одразу, без перезавантаження
+- 🌐 24 мови інтерфейсу — вибір у шапці, перемикання миттєве, без перезавантаження
 - 🔇 Плавне вимкнення — звук вкладки повертається без клацання
 - 🔒 Працює через захоплення вкладки, а не через елемент плеєра — не залежить від того, як сайт виводить звук
 
@@ -181,7 +181,7 @@ The processing engine is written in Rust and compiled to WASM. Everything runs l
 - 🔬 48 or 96 kHz sample rate and 2× oversampling for nonlinear modules
 - 🛡 True-peak limiter with 4× peak measurement — no clipping, no harshness
 - 💾 Preset export to JSON
-- 🌐 Ukrainian and English — switched instantly, no reload
+- 🌐 24 interface languages — pick in the header, switches instantly, no reload
 - 🔇 Smooth stop — tab audio returns with no click
 - 🔒 Works by capturing the tab, not the player element — independent of how a site outputs sound
 
